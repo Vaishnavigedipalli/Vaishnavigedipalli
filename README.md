@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Vaishnavi Gedipalli
 
-<!--
-**Vaishnavigedipalli/Vaishnavigedipalli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer | Python, Java, SQL
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Student at GATE Degree College, Tirupati
+- Interested in software development and problem solving
+- Currently learning Git and GitHub
+- Building projects to improve my coding skills
+
+## Skills
+
+Python | Java | SQL | Git | GitHub
+
+## Connect with Me
+
+LinkedIn: https://www.linkedin.com/in/gedipallivaishnavi
